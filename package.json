@@ -1,0 +1,9 @@
+{
+  "name": "community-privacy-toolkit",
+  "version": "0.1.0",
+  "description": "Passive security-header checks for small organisations and community websites.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=18.17" },
+  "scripts": { "audit": "node src/audit.mjs", "test": "node --test" }
+}
